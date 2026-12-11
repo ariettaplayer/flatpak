@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arietta's Flatpak repository</title>
+<link rel="icon" href="arietta.png">
+<style>
+body { font-family: sans-serif; line-height: 1.5; max-width: 46em; margin: 2em auto; padding: 0 1em; background: #131316; color: #F3EFE7; }
+a { color: #FF5A36; }
+pre, code { background: #1B1B20; }
+pre { padding: .7em 1em; overflow-x: auto; }
+small { color: #9B978F; }
+</style>
+</head>
+<body>
+<h1>Arietta</h1>
+<p>A music player: <a href="https://github.com/ariettaplayer/arietta">https://github.com/ariettaplayer/arietta</a>. This is its Flatpak repository. Arietta
+installed from it is brought up to date with your other Flatpaks, on any distribution.</p>
+<pre>flatpak install --user https://ariettaplayer.github.io/flatpak/io.github.ariettaplayer.Arietta.flatpakref</pre>
+<p>Or the repositories first, then Arietta from this one. It runs on Flathub's KDE runtime, so
+Flathub must be one of your own repositories too (the line above adds it by itself; a
+distribution that has Flathub for the whole computer does not count for <code>--user</code>):</p>
+<pre>flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak remote-add --user --if-not-exists arietta https://ariettaplayer.github.io/flatpak/arietta.flatpakrepo
+flatpak install --user arietta io.github.ariettaplayer.Arietta</pre>
+<p>Everything in this repository is signed with the key <code>6F62 029E 4590 5F65 BC7A F1DA CDE1 42DA 4206 CAFA</code>
+(<a href="arietta.gpg">arietta.gpg</a>).</p>
+<h2>In it</h2>
+<ul>
+<li>Arietta 0.3.0: <a href="https://github.com/ariettaplayer/arietta/releases/tag/v0.3.0">the release</a>, <a href="sources/arietta-0.3.0-flatpak-sources.tar">its sources</a></li>
+<li>Arietta 0.2.0: <a href="https://github.com/ariettaplayer/arietta/releases/tag/v0.2.0">the release</a>, <a href="sources/arietta-0.2.0-flatpak-sources.tar">its sources</a></li>
+</ul>
+<p><small>Arietta is free software under the GNU GPL, version 3 or later. It carries libraries
+of others under the GPL and the LGPL: the sources above are those of everything in it but
+Flathub's runtime, with the recipe that builds it. The icon is under CC BY-SA 4.0.</small></p>
+</body>
+</html>
